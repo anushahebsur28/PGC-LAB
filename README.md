@@ -191,7 +191,7 @@ PGC_Lab/
 
 ## 👨‍💻 Author
 
-- **Janaki M**
-- GitHub: [@Janaki1711](https://github.com/Janaki1711)
+- **Anusha Hebasur**
+- GitHub: [@anushahebsur28](https://github.com/anushahebsur28)
 - Department of Computer Science and Engineering (Artificial Intelligence)
 - Course: Parallel and GPU Computing (26ECAC304)
