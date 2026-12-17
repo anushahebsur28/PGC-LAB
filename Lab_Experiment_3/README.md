@@ -51,7 +51,6 @@ Lab_Experiment_3/
 │   ├── semaphore.c                                     # Program 5: POSIX semaphore synchronization
 │   ├── compare_sync.c                                  # Program 6: Multi-thread comparison benchmark suite
 │   └── Makefile                                        # Automated compilation build script
-├── .gitignore
 └── README.md
 ```
 
