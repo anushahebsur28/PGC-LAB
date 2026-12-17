@@ -52,7 +52,6 @@ Lab_Experiment_4/
 │   ├── numa_sweep.c                                    # 512 MB memory sweep benchmark
 │   ├── compare_numa.c                                  # Unified execution suite
 │   └── Makefile
-├── .gitignore
 └── README.md
 ```
 
