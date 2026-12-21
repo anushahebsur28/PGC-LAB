@@ -22,55 +22,6 @@ A comprehensive laboratory repository featuring empirical benchmarks, microarchi
 
 ---
 
-## 🏛️ Course Architecture & Paradigm Overview
-
-```mermaid
-flowchart TD
-    subgraph PGC ["Parallel & GPU Computing (26ECAC304)"]
-        direction TB
-        
-        subgraph E1 ["Lab Experiment 1: Multi-Model Parallelism"]
-            direction LR
-            E1_Seq["Sequential CPU<br/>(1 Thread)"]
-            E1_OMP["OpenMP Shared Memory<br/>(8 Threads)"]
-            E1_MPI["MPI Distributed Memory<br/>(4 VM Cluster)"]
-            E1_CUDA["CUDA SIMT Acceleration<br/>(16M GPU Threads)"]
-        end
-
-        subgraph E2 ["Lab Experiment 2: Multithreading Scalability"]
-            direction LR
-            E2_PT["POSIX Threads (Pthreads)<br/>Explicit Management"]
-            E2_OMP["OpenMP Primitives<br/>Directive-Driven"]
-            E2_Work["10^9 Numerical Iterations<br/>10.4x Peak Speedup"]
-        end
-
-        subgraph E3 ["Lab Experiment 3: Concurrency Synchronization"]
-            direction LR
-            E3_Race["Data Race Hazards<br/>(Up to 84.7% Loss)"]
-            E3_Crit["Critical Sections<br/>(Coarse Locking)"]
-            E3_Atom["Hardware Atomics<br/>(LOCK XADD)"]
-            E3_Lock["OpenMP Locks<br/>(omp_lock_t)"]
-            E3_Barr["Phase Barriers<br/>(Rendezvous)"]
-        end
-
-        subgraph E4 ["Lab Experiment 4: Memory Systems & Coherence"]
-            direction LR
-            E4_Proto["MSI vs MESI vs MOESI<br/>Snooping Cache Simulator"]
-            E4_False["False Sharing Analysis<br/>Adjacent vs 64B Padded"]
-            E4_NUMA["NUMA Memory Access<br/>Local vs Remote Placement"]
-        end
-
-        subgraph E5 ["Lab Experiment 5: Deep Learning CUDA Kernels"]
-            direction LR
-            E5_MM["Dense GEMM + Bias<br/>(2D Grid Indexing)"]
-            E5_ACT["ReLU & Sigmoid<br/>(1D SIMT Kernels)"]
-            E5_Infer["2-Layer Forward Pass<br/>41.94x Kernel Speedup"]
-        end
-    end
-```
-
----
-
 ## 🔬 Consolidated Benchmark Summary
 
 | Experiment | Workload Specification | Baseline Metric | Optimized Metric | Measured Speedup / Gain |
